@@ -42,6 +42,20 @@ Provides automated code review for pull requests using multiple specialized agen
   - `/code-review` - Automated PR review workflow
 - **Use case**: Automated code review on pull requests with high-confidence issue detection (threshold ≥80)
 
+### [context-pruning](./context-pruning/)
+
+**Context Management Plugin**
+
+Provides lightweight context management tools for pruning conversation history without full summarization. Implements the feature requested in [issue #6390](https://github.com/anthropics/claude-code/issues/6390).
+
+- **Commands**:
+  - `/prune` - Reduce context by focusing on recent messages
+  - `/checkpoint` - Mark conversation waypoints for later pruning reference
+- **Hooks**:
+  - PreCompact hook provides pruning hints before automatic compaction
+  - SessionStart hook adds context management awareness
+- **Use case**: Quick context resets during long development sessions without waiting for full compaction
+
 ### [feature-dev](./feature-dev/)
 
 **Comprehensive Feature Development Workflow Plugin**

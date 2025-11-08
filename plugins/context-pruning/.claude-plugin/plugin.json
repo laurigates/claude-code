@@ -1,0 +1,9 @@
+{
+  "name": "context-pruning",
+  "description": "Lightweight context management tools for pruning conversation history without full summarization",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}
